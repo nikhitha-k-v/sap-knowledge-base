@@ -1,0 +1,485 @@
+{
+  "total_repositories": 24,
+  "total_files_copied": 11454,
+  "total_files_excluded": 26190,
+  "total_files_requiring_license_review": 51,
+  "collisions_detected": 0,
+  "repositories": [
+    {
+      "repository": "Tutorials",
+      "github_url": "https://github.com/sap-tutorials/Tutorials.git",
+      "commit_sha": "795861f7b1061fd9eb6b255abecf563e039f5905",
+      "curation_status": "INCLUDE",
+      "destination_folder": "SAP-Tutorials",
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_holder": "2025 SAP SE or an SAP affiliate company and https://github.com/sap-tutorials/Tutorials contributors",
+      "attribution_requirements": "Attribution required under CC-BY-4.0: retain copyright notice, license link, and indicate if modified.",
+      "files_copied": 761,
+      "files_excluded": 10826,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 9,
+        "boilerplate_repo_readme": 1,
+        "asset_or_binary": 9198,
+        "excluded_dir": 205,
+        "repo_config": 2,
+        "tutorial_img_asset_dir": 1395,
+        "other_excluded": 3,
+        "sample_input_pdf": 12,
+        "empty_file": 1
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "abap-cheat-sheets",
+      "github_url": "https://github.com/SAP-samples/abap-cheat-sheets.git",
+      "commit_sha": "5e3abfa2cbe586bdadcabc42d36d2fb7bc8cc50f",
+      "curation_status": "INCLUDE",
+      "destination_folder": "ABAP/ABAP-Cheat-Sheets",
+      "license_id": "Apache-2.0",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "copyright_holder": "2022 SAP SE or an SAP affiliate company and abap-cheat-sheets contributors",
+      "attribution_requirements": "Attribution required under Apache-2.0: retain copyright, patent, trademark, and attribution notices (including NOTICE where provided). Also subject to SAP External Products API Calls notice in attribution/notices/.",
+      "files_copied": 119,
+      "files_excluded": 113,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 3,
+        "excluded_dir": 1,
+        "asset_or_binary": 25,
+        "standalone_html_viewer": 1,
+        "abapgit_xml_metadata": 83
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "abap-core-development",
+      "github_url": "https://github.com/sap-tutorials/abap-core-development.git",
+      "commit_sha": "324b7dabfb9e0fc9e4c7bd80cf7a317d34069ddb",
+      "curation_status": "INCLUDE",
+      "destination_folder": "ABAP/ABAP-Core-Development",
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_holder": "2022 SAP SE or an SAP affiliate company and abap-core-development contributors",
+      "attribution_requirements": "Attribution required under CC-BY-4.0: retain copyright notice, license link, and indicate if modified. Also subject to SAP External Products API Calls notice in attribution/notices/.",
+      "files_copied": 211,
+      "files_excluded": 4782,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 5,
+        "boilerplate_repo_readme": 1,
+        "asset_or_binary": 4640,
+        "excluded_dir": 135,
+        "empty_file": 1
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "abap-oo-basics",
+      "github_url": "https://github.com/SAP-samples/abap-oo-basics.git",
+      "commit_sha": "11a712ba92f35fd3098c21b51ecca207168421f5",
+      "curation_status": "INCLUDE",
+      "destination_folder": "ABAP/ABAP-Examples/abap-oo-basics",
+      "license_id": "Apache-2.0",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "copyright_holder": "2026 SAP SE or an SAP affiliate company and abap-oo-basics contributors",
+      "attribution_requirements": "Attribution required under Apache-2.0: retain copyright, patent, trademark, and attribution notices (including NOTICE where provided). Also subject to SAP External Products API Calls notice in attribution/notices/.",
+      "files_copied": 49,
+      "files_excluded": 60,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 3,
+        "excluded_dir": 4,
+        "abapgit_xml_metadata": 53
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "abap-partner-reference-application",
+      "github_url": "https://github.com/SAP-samples/abap-partner-reference-application.git",
+      "commit_sha": "a07315a556d8a8e0f9ce15c5e607e071714c2aaf",
+      "curation_status": "INCLUDE",
+      "destination_folder": "ABAP/ABAP-RAP/abap-partner-reference-application",
+      "license_id": "Apache-2.0",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "copyright_holder": "2025 SAP SE or an SAP affiliate company and abap-partner-reference-application contributors",
+      "attribution_requirements": "Attribution required under Apache-2.0: retain copyright, patent, trademark, and attribution notices (including NOTICE where provided). Also subject to SAP External Products API Calls notice in attribution/notices/.",
+      "files_copied": 118,
+      "files_excluded": 342,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 4,
+        "excluded_dir": 104,
+        "binary_form_asset": 1,
+        "app_deployment_boilerplate": 54,
+        "abapgit_xml_metadata": 139,
+        "abapgit_json_metadata": 15,
+        "asset_or_binary": 25
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "abap-platform-code-samples-cloud",
+      "github_url": "https://github.com/SAP-archive/abap-platform-code-samples-cloud.git",
+      "commit_sha": "dc37752fef0582d7155dd0096618fb3155e2a0d9",
+      "curation_status": "INCLUDE",
+      "destination_folder": "ABAP/ABAP-Examples/abap-platform-code-samples-cloud",
+      "license_id": "Apache-2.0",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "copyright_holder": "2021 SAP SE or an SAP affiliate company and abap-platform-code-samples-cloud contributors",
+      "attribution_requirements": "Attribution required under Apache-2.0: retain copyright, patent, trademark, and attribution notices (including NOTICE where provided). Also subject to SAP External Products API Calls notice in attribution/notices/.",
+      "files_copied": 11,
+      "files_excluded": 46,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 2,
+        "excluded_dir": 27,
+        "abapgit_xml_metadata": 14,
+        "asset_or_binary": 3
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "abap-platform-rap-opensap",
+      "github_url": "https://github.com/SAP-samples/abap-platform-rap-opensap.git",
+      "commit_sha": "71f57c5a1fc1cf902bd38afb1259f79610732ce6",
+      "curation_status": "INCLUDE",
+      "destination_folder": "ABAP/ABAP-RAP/abap-platform-rap-opensap",
+      "license_id": "Apache-2.0",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "copyright_holder": "2020 SAP SE or an SAP affiliate company and abap-platform-rap-opensap contributors",
+      "attribution_requirements": "Attribution required under Apache-2.0: retain copyright, patent, trademark, and attribution notices (including NOTICE where provided). Also subject to SAP External Products API Calls notice in attribution/notices/.",
+      "files_copied": 83,
+      "files_excluded": 524,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 3,
+        "excluded_dir": 519,
+        "empty_file": 2
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "abap-platform-refscen-flight",
+      "github_url": "https://github.com/SAP-samples/abap-platform-refscen-flight.git",
+      "commit_sha": "539e4399ab9964263e3ef9a5df1d985e206ded37",
+      "curation_status": "INCLUDE",
+      "destination_folder": "S4HANA/Reference-Scenarios/abap-platform-refscen-flight",
+      "license_id": "Apache-2.0",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "copyright_holder": "2018-2020 SAP SE or an SAP affiliate company and abap-platform-refscen-flight",
+      "attribution_requirements": "Attribution required under Apache-2.0: retain copyright, patent, trademark, and attribution notices (including NOTICE where provided). Also subject to SAP External Products API Calls notice in attribution/notices/.",
+      "files_copied": 1,
+      "files_excluded": 3,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 2,
+        "excluded_dir": 1
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "btp-best-practices-guide",
+      "github_url": "https://github.com/SAP-docs/btp-best-practices-guide.git",
+      "commit_sha": "df779251d460b79a2fc029b55a17bd3400e647bd",
+      "curation_status": "INCLUDE",
+      "destination_folder": "BTP/Best-Practices",
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_holder": "2021-2023 SAP SE or an SAP affiliate company and btp-best-practices-guide contributors",
+      "attribution_requirements": "Attribution required under CC-BY-4.0: retain copyright notice, license link, and indicate if modified.",
+      "files_copied": 51,
+      "files_excluded": 48,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 3,
+        "boilerplate_repo_readme": 1,
+        "excluded_dir": 44
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "btp-business-application-studio",
+      "github_url": "https://github.com/SAP-docs/btp-business-application-studio.git",
+      "commit_sha": "1e0e5e78b35d526edb1a6c5decc450d07b959a0a",
+      "curation_status": "INCLUDE",
+      "destination_folder": "BTP/Business-Application-Studio",
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_holder": "2021-2023 SAP SE or an SAP affiliate company and btp-business-application-studio contributors",
+      "attribution_requirements": "Attribution required under CC-BY-4.0: retain copyright notice, license link, and indicate if modified.",
+      "files_copied": 132,
+      "files_excluded": 169,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 3,
+        "boilerplate_repo_readme": 1,
+        "excluded_dir": 161,
+        "asset_or_binary": 4
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "btp-cloud-identity-services",
+      "github_url": "https://github.com/SAP-docs/btp-cloud-identity-services.git",
+      "commit_sha": "f9d223ac181ae7cf33b1094c90cf808908befeee",
+      "curation_status": "INCLUDE",
+      "destination_folder": "BTP/Cloud-Identity-Services",
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_holder": "2022-2024 SAP SE or an SAP affiliate company and sap-docs/btp-cloud-identity-services contributors",
+      "attribution_requirements": "Attribution required under CC-BY-4.0: retain copyright notice, license link, and indicate if modified.",
+      "files_copied": 761,
+      "files_excluded": 161,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 3,
+        "boilerplate_repo_readme": 1,
+        "excluded_dir": 153,
+        "asset_or_binary": 4
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "btp-cloud-identity-services-system-integration-guide",
+      "github_url": "https://github.com/SAP-docs/btp-cloud-identity-services-system-integration-guide.git",
+      "commit_sha": "d3b33f1c486adb8a698c628b195e011e4834a308",
+      "curation_status": "INCLUDE",
+      "destination_folder": "BTP/Cloud-Identity-Services-System-Integration-Guide",
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_holder": "2023 SAP SE or an SAP affiliate company and btp-cloud-identity-services-system-integration-guide contributors",
+      "attribution_requirements": "Attribution required under CC-BY-4.0: retain copyright notice, license link, and indicate if modified.",
+      "files_copied": 34,
+      "files_excluded": 30,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 3,
+        "boilerplate_repo_readme": 1,
+        "excluded_dir": 26
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "btp-cloud-platform",
+      "github_url": "https://github.com/SAP-docs/btp-cloud-platform.git",
+      "commit_sha": "418bcbff91cdf0bd43c1e05354facda3106dfff5",
+      "curation_status": "INCLUDE",
+      "destination_folder": "BTP/Cloud-Platform",
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_holder": "2021-2023 SAP SE or an SAP affiliate company and https://github.com/sap-docs/btp-cloud-platform contributors",
+      "attribution_requirements": "Attribution required under CC-BY-4.0: retain copyright notice, license link, and indicate if modified.",
+      "files_copied": 2074,
+      "files_excluded": 388,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 4,
+        "boilerplate_repo_readme": 1,
+        "excluded_dir": 379,
+        "asset_or_binary": 4
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "btp-connectivity",
+      "github_url": "https://github.com/SAP-docs/btp-connectivity.git",
+      "commit_sha": "9bd9ab35ff0da94b549386bed7b7cb3dddc8fff1",
+      "curation_status": "INCLUDE",
+      "destination_folder": "Integration/Connectivity",
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_holder": "2023 SAP SE or an SAP affiliate company and sap-docs/btp-connectivity contributors",
+      "attribution_requirements": "Attribution required under CC-BY-4.0: retain copyright notice, license link, and indicate if modified.",
+      "files_copied": 400,
+      "files_excluded": 354,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 3,
+        "boilerplate_repo_readme": 1,
+        "excluded_dir": 350
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "btp-dev-guidance",
+      "github_url": "https://github.com/sap-tutorials/btp-dev-guidance.git",
+      "commit_sha": "bfbe7231cbe91e69aaa65807c2925991480b28c4",
+      "curation_status": "INCLUDE",
+      "destination_folder": "BTP/Dev-Guidance",
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_holder": "2025 SAP SE or an SAP affiliate company and https://github.com/sap-tutorials/btp-dev-guidance contributors",
+      "attribution_requirements": "Attribution required under CC-BY-4.0: retain copyright notice, license link, and indicate if modified.",
+      "files_copied": 30,
+      "files_excluded": 396,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 5,
+        "excluded_dir": 7,
+        "asset_or_binary": 384
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "btp-developer-guide",
+      "github_url": "https://github.com/SAP-docs/btp-developer-guide.git",
+      "commit_sha": "847f13a6990c027ea3bd7f9041567c033eae95d6",
+      "curation_status": "INCLUDE",
+      "destination_folder": "BTP/Developer-Guide",
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_holder": "2023 SAP SE or an SAP affiliate company and sap-docs/btp-developer-guide contributors",
+      "attribution_requirements": "Attribution required under CC-BY-4.0: retain copyright notice, license link, and indicate if modified.",
+      "files_copied": 58,
+      "files_excluded": 35,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 3,
+        "boilerplate_repo_readme": 1,
+        "excluded_dir": 31
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "btp-fiori-tools",
+      "github_url": "https://github.com/SAP-docs/btp-fiori-tools.git",
+      "commit_sha": "c280d2d258724588c1d8d8b7007b9d3c697472a3",
+      "curation_status": "INCLUDE",
+      "destination_folder": "BTP/Fiori-Tools",
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_holder": "2023 SAP SE or an SAP affiliate company and SAP-docs/btp-fiori-tools contributors",
+      "attribution_requirements": "Attribution required under CC-BY-4.0: retain copyright notice, license link, and indicate if modified.",
+      "files_copied": 199,
+      "files_excluded": 109,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 3,
+        "boilerplate_repo_readme": 1,
+        "excluded_dir": 100,
+        "asset_or_binary": 5
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "btp-integration-suite",
+      "github_url": "https://github.com/SAP-docs/btp-integration-suite.git",
+      "commit_sha": "1fbd3852497c031e8687478434b9491384e55361",
+      "curation_status": "INCLUDE",
+      "destination_folder": "Integration/Integration-Suite",
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_holder": "2022-2023 SAP SE or an SAP affiliate company and btp-integration-suite contributors",
+      "attribution_requirements": "Attribution required under CC-BY-4.0: retain copyright notice, license link, and indicate if modified.",
+      "files_copied": 3788,
+      "files_excluded": 1572,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 3,
+        "boilerplate_repo_readme": 1,
+        "excluded_dir": 1516,
+        "asset_or_binary": 52
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "cloud-abap-rap",
+      "github_url": "https://github.com/SAP-samples/cloud-abap-rap.git",
+      "commit_sha": "2115972ad7b694b6771f021287cad99cab2c282d",
+      "curation_status": "INCLUDE",
+      "destination_folder": "ABAP/ABAP-RAP/cloud-abap-rap",
+      "license_id": "Apache-2.0",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "copyright_holder": "2020 SAP SE or an SAP affiliate company",
+      "attribution_requirements": "Attribution required under Apache-2.0: retain copyright, patent, trademark, and attribution notices (including NOTICE where provided). Also subject to SAP External Products API Calls notice in attribution/notices/.",
+      "files_copied": 12,
+      "files_excluded": 57,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 5,
+        "excluded_dir": 51,
+        "empty_file": 1
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "joule-studio",
+      "github_url": "https://github.com/sap-tutorials/joule-studio.git",
+      "commit_sha": "b8b6b62295d505dbcb3e6fa48f0ffeea2c1a6e60",
+      "curation_status": "EXCLUDE_RESTRICTIVE",
+      "destination_folder": null,
+      "license_id": "SAP-Tutorials-NonCommercial-NoRedistribution",
+      "license_url": "https://github.com/sap-tutorials/joule-studio/blob/b8b6b62295d505dbcb3e6fa48f0ffeea2c1a6e60/LICENSE.txt",
+      "copyright_holder": "2022 SAP SE or an SAP affiliate company. All rights reserved.",
+      "attribution_requirements": "Excluded: LICENSE.txt restricts non-code tutorial content to personal non-commercial use and prohibits copying, distributing, storing, modifying, or publicly displaying without prior written consent from SAP.",
+      "files_copied": 0,
+      "files_excluded": 278,
+      "excluded_breakdown": {
+        "restrictive_license_or_asset": 278
+      },
+      "files_requiring_license_review": 13
+    },
+    {
+      "repository": "sap-artificial-intelligence",
+      "github_url": "https://github.com/SAP-docs/sap-artificial-intelligence.git",
+      "commit_sha": "aae187611ee1537df46fff0e9524c0452588439f",
+      "curation_status": "INCLUDE",
+      "destination_folder": "Artificial-Intelligence/sap-artificial-intelligence",
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_holder": "2023 SAP SE or an SAP affiliate company and sap-artificial-intelligence contributors",
+      "attribution_requirements": "Attribution required under CC-BY-4.0: retain copyright notice, license link, and indicate if modified.",
+      "files_copied": 673,
+      "files_excluded": 281,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 3,
+        "boilerplate_repo_readme": 1,
+        "excluded_dir": 269,
+        "asset_or_binary": 8
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "sap-build-apps",
+      "github_url": "https://github.com/sap-tutorials/sap-build-apps.git",
+      "commit_sha": "8caa40d3b2dfa2a598917caa3ec13469c7e889cc",
+      "curation_status": "REVIEW_REQUIRED",
+      "destination_folder": null,
+      "license_id": "REVIEW_REQUIRED",
+      "license_url": null,
+      "copyright_holder": "Unclear (root LICENSE states CC-BY-4.0; .reuse/dep5 contains unfilled template referencing Apache-2.0 and third-party placeholders)",
+      "attribution_requirements": "Excluded pending manual license verification.",
+      "files_copied": 0,
+      "files_excluded": 1003,
+      "excluded_breakdown": {
+        "license_review_or_asset": 1003
+      },
+      "files_requiring_license_review": 38
+    },
+    {
+      "repository": "sap-build-process-automation",
+      "github_url": "https://github.com/sap-tutorials/sap-build-process-automation.git",
+      "commit_sha": "dde3adafb863dbd4af93fd613edea7c9af2e38c1",
+      "curation_status": "INCLUDE",
+      "destination_folder": "SAP-Build/Process-Automation",
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_holder": "2024 SAP SE or an SAP affiliate company",
+      "attribution_requirements": "Attribution required under CC-BY-4.0: retain copyright notice, license link, and indicate if modified. Also subject to SAP External Products API Calls notice in attribution/notices/.",
+      "files_copied": 97,
+      "files_excluded": 3338,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 6,
+        "boilerplate_repo_readme": 1,
+        "asset_or_binary": 3127,
+        "excluded_dir": 201,
+        "sample_input_pdf": 1,
+        "other_excluded": 2
+      },
+      "files_requiring_license_review": 0
+    },
+    {
+      "repository": "sapui5",
+      "github_url": "https://github.com/SAP-docs/sapui5.git",
+      "commit_sha": "913009e3b0957872c7fe0dea5ccdcfc8b9c35a5a",
+      "curation_status": "INCLUDE",
+      "destination_folder": "SAPUI5",
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_holder": "2022-2023 SAP SE or an SAP affiliate company and sapui5 contributors",
+      "attribution_requirements": "Attribution required under CC-BY-4.0: retain copyright notice, license link, and indicate if modified.",
+      "files_copied": 1792,
+      "files_excluded": 1275,
+      "excluded_breakdown": {
+        "repo_admin_or_license_file": 3,
+        "boilerplate_repo_readme": 1,
+        "excluded_dir": 1266,
+        "asset_or_binary": 5
+      },
+      "files_requiring_license_review": 0
+    }
+  ]
+}

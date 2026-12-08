@@ -1,0 +1,37 @@
+<!-- loio6615668828a7431c9ae38abe04d63feb -->
+
+# Hybrid View
+
+You can view both analytical data \(chart format\) and transactional data \(table format\) using the hybrid view in SAP Fiori elements for OData V2.
+
+
+
+The hybrid view is the default data display mode in the ALP content area. Users can interact with both the chart and the table. The initial view of the chart visualizes the most important aspects of the whole dataset. Selecting a dimension within a chart area automatically filters all relevant information in the table area. For example, if a chart selection is Country=ABC, then all records associated with this country selection are filtered in the table.
+
+> ### Note:  
+> Hybrid mode is not available for tablets or smartphones.
+
+Make the following setting:
+
+> ### Sample Code:  
+> ```
+> 
+> "settings": {
+>     "defaultContentView": "charttable",
+> }
+> 
+> ```
+
+> ### Note:  
+> Ensure that the chart context dimensions are set as visible columns in the table for optimal accuracy of highlights. The *auto-hide* feature is displayed in the hybrid view \(chart and table\). When the feature is turned off, the table records that are not affected by the chart selection are also displayed in the table. If the feature is turned on, then only the records that are affected by the chart selection \(for example, only the highlighted records\) are displayed in the table. In this case, chart selection acts as an additional filter. The table records that match the selected chart context are highlighted.
+
+> ### Tip:  
+> Note that the hybrid view is available in laptops with a screen height that is larger than 900px.
+> 
+> The hybrid view is disabled for analytical and grid table types in cozy mode and with a resolution that is less than 900px. However, this restriction doesn't apply to responsive tables.
+
+**Related Information**  
+
+
+[Configuring the Content Area](configuring-the-content-area-fc7d73c.md "You can visualize data from the main entity set and seamlessly navigate to an SAP Fiori elements for OData V2 app.")
+

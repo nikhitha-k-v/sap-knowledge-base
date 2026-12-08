@@ -1,0 +1,26 @@
+<!-- loio8bb6972c4e6f4de7ab95ab0e1bc84837 -->
+
+# Data Space Integration
+
+Data Space Integration is a capability of SAP Integration Suite for offering, consuming, and managing data assets within data spaces as a provider or consumer
+
+For information about the regions in which Data Space Integration is available, see SAP Note [3518230](https://me.sap.com/notes/3518230).
+
+Data Space Integration covers these areas:
+
+-   [Initial Setup](initial-setup-b2bdea7.md): Set up Data Space Integration for the first time, configure user access, and get started in the application.
+
+-   [Using APIs to Work With Data Space Integration](using-apis-to-work-with-data-space-integration-411fd1e.md): Learn how you can use APIs to interact with other participants of a data space.
+
+-   [Consuming Data Space Assets](consuming-data-space-assets-5c0cdb8.md): Find out how you can work with the assets of another participant of a data space.
+
+-   [Design within Data Spaces](design-within-data-spaces-079b342.md): Get started creating assets, policies, and contract definitions, and offer them to others.
+
+-   [Configure in Data Spaces](configure-in-data-spaces-7b65115.md): Create company policies to define rules for requesting and accepting offers made by another participant of a data space.
+
+-   [Identity and Access Management for Data Space Integration](identity-and-access-management-for-data-space-integration-211c66a.md): Learn about the roles and authorizations that you need to work with Data Space Integration.
+-   [Monitoring in Data Spaces](monitoring-in-data-spaces-a247cc4.md): Keep an overview of the active agreements that you're involved with.
+
+-   [Getting Support for Data Space Integration](getting-support-for-data-space-integration-166fa88.md): If you're facing issues, report an incident in our SAP Support Portal.
+
+
